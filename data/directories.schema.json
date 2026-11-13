@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Awesome Launch Directories data",
+  "type": "object",
+  "required": ["updated", "directories", "avoid"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "updated": { "type": "string", "format": "date", "description": "Newest check date in the file." },
+    "directories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url", "category", "signup", "signupClaimed", "gates", "pricing", "cheapestPaid", "link", "linkSource", "badge", "launchDays", "daysToLive", "dr", "drSource", "result", "firstTried", "lastChecked", "note"],
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https://" },
+          "category": { "enum": ["launch", "ai-tools", "saas", "mcp-agents", "developer", "github-list", "design"] },
+          "signup": {
+            "type": "array",
+            "minItems": 1,
+            "description": "Sign-up methods, the one we used first comes first.",
+            "items": { "enum": ["none", "email only", "email link", "email + password", "Google", "GitHub", "X", "LinkedIn", "other OAuth", "phone", "mail pitch", "GitHub PR or issue", "CLI or API", "unknown"] }
+          },
+          "signupClaimed": { "type": "boolean", "description": "True when some listed sign-up options are stated by the site but were not used by us." },
+          "gates": {
+            "type": "array",
+            "description": "Extra gates besides the sign-up.",
+            "items": { "enum": ["captcha", "click test", "phone", "badge or backlink", "payment", "review", "DNS"] }
+          },
+          "pricing": { "enum": ["free", "free with paid upgrades", "paid only", "unknown"] },
+          "cheapestPaid": { "type": ["string", "null"], "description": "Cheapest paid option we saw, as the site wrote it." },
+          "link": { "enum": ["dofollow", "nofollow", "unknown", "no link"] },
+          "linkSource": { "enum": ["checked", "claimed by the site", null], "description": "checked = we read rel on a live page." },
+          "badge": { "enum": ["none", "required to be listed", "required for dofollow", "link back asked", "optional"] },
+          "launchDays": { "type": "boolean", "description": "The place launches products on a date or a weekly board." },
+          "daysToLive": { "type": ["integer", "null"], "minimum": 0, "description": "Days from our submit to a live listing; null when not live." },
+          "dr": { "type": ["integer", "null"], "minimum": 0, "maximum": 100, "description": "Claimed Ahrefs Domain Rating; never measured by us." },
+          "drSource": { "type": ["string", "null"] },
+          "result": { "enum": ["live", "pending", "not listed"], "description": "What happened to our submission." },
+          "firstTried": { "type": "string", "format": "date" },
+          "lastChecked": { "type": "string", "format": "date" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "avoid": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url", "reason", "checked"],
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https://" },
+          "reason": { "type": "string" },
+          "checked": { "type": "string", "format": "date" }
+        }
+      }
+    }
+  }
+}

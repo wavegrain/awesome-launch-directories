@@ -1,0 +1,16 @@
+{
+  "name": "awesome-launch-directories",
+  "private": true,
+  "description": "Launch sites, AI directories, MCP registries and GitHub lists, each tried with a real product: sign-up method, cost, link type, badge rule and time to go live.",
+  "license": "CC0-1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "lint": "npx --yes awesome-lint@2.3.0 README.md",
+    "social": "node scripts/social-preview.mjs"
+  }
+}
