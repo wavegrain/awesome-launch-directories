@@ -1,5 +1,6 @@
 // Header art: a split-flap departures board whose rows come from the data.
 // Plain SVG with CSS animation, so it works as an <img> on GitHub. Motion stops under prefers-reduced-motion.
+// The resting state is the visible state: if a viewer pauses or skips the animation, the board still shows.
 
 const THEMES = {
   dark: { bg: '#0d1117', panel: '#151b23', tile: '#212830', tileEdge: '#2f3742', ink: '#e6edf3', muted: '#8b949e', line: '#30363d', green: '#3fb950', amber: '#d29922', scan: '#58a6ff' },
@@ -38,10 +39,9 @@ export function headerSvg({ theme, rows, stats, still = false }) {
       const delay = (0.15 + r * 0.22 + c * 0.035).toFixed(3);
       tiles += `<g class="flap" style="animation-delay:${delay}s"><rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="4"/><line x1="${x}" y1="${y + tileH / 2}" x2="${x + tileW}" y2="${y + tileH / 2}"/>${ch.trim() ? `<text x="${x + tileW / 2}" y="${y + 22}">${xml(ch)}</text>` : ''}</g>`;
     });
-    const delay = (0.6 + r * 0.22).toFixed(2);
     const link = d.link === 'dofollow' ? 'DOFOLLOW' : d.link === 'nofollow' ? 'NOFOLLOW' : d.link === 'no link' ? 'NO LINK' : '?';
     const live = d.daysToLive === 0 ? 'SAME DAY' : d.daysToLive === 1 ? '1 DAY' : `${d.daysToLive} DAYS`;
-    cells += `<g class="cell" style="animation-delay:${delay}s">`;
+    cells += '<g>';
     cells += `<text class="val" x="${cols.signup}" y="${y + 22}">${xml(SIGNUP_SHORT[d.signup[0]] ?? '?')}</text>`;
     cells += `<text class="val" x="${cols.link}" y="${y + 22}">${link}</text>`;
     cells += `<text class="val" x="${cols.live}" y="${y + 22}">${live}</text>`;
@@ -61,20 +61,18 @@ export function headerSvg({ theme, rows, stats, still = false }) {
   .flap rect { fill: ${t.tile}; stroke: ${t.tileEdge}; }
   .flap line { stroke: ${t.bg}; stroke-width: 1.5; opacity: .9; }
   .flap text { fill: ${t.ink}; font-size: 20px; font-weight: 600; text-anchor: middle; }
-  .flap { transform-box: fill-box; transform-origin: center; animation: flip .42s cubic-bezier(.3,.7,.4,1) both; }
+  .flap { transform-box: fill-box; transform-origin: center; animation: flip 9s ease-in-out infinite; }
   .val { fill: ${t.ink}; font-size: 15px; letter-spacing: 1px; }
-  .cell { animation: fade .6s ease-out both; }
   .pill { fill: none; stroke: ${t.green}; stroke-width: 1.5; }
   .pilltext { fill: ${t.green}; font-size: 13px; font-weight: 700; letter-spacing: 2px; }
   .dot { fill: ${t.green}; animation: pulse 2.4s ease-in-out infinite; }
   .scan { fill: ${t.scan}; opacity: 0; animation: scan 7s ease-in-out 2.4s infinite; }
   .foot { fill: ${t.muted}; font-size: 14px; letter-spacing: 1px; }
   .foot tspan.n { fill: ${t.ink}; font-weight: 700; }
-  @keyframes flip { 0% { transform: scaleY(0); opacity: 0; } 60% { transform: scaleY(1.06); opacity: 1; } 100% { transform: scaleY(1); opacity: 1; } }
-  @keyframes fade { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+  @keyframes flip { 0%, 5%, 100% { transform: scaleY(1); } 2.5% { transform: scaleY(.06); } }
   @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
   @keyframes scan { 0% { opacity: 0; transform: translateY(0); } 8% { opacity: .07; } 85% { opacity: .07; transform: translateY(${(rows.length - 1) * rowH}px); } 100% { opacity: 0; transform: translateY(${(rows.length - 1) * rowH}px); } }
-  @media (prefers-reduced-motion: reduce) { .flap, .cell, .dot, .scan { animation: none; } }${still ? '\n  .flap, .cell, .dot, .scan { animation: none !important; }' : ''}
+  @media (prefers-reduced-motion: reduce) { .flap, .dot, .scan { animation: none; } }${still ? '\n  .flap, .dot, .scan { animation: none !important; }' : ''}
 </style>
 <rect width="${W}" height="${H}" fill="${t.bg}"/>
 <rect x="40" y="36" width="${W - 80}" height="${H - 72}" rx="18" fill="${t.panel}" stroke="${t.line}"/>

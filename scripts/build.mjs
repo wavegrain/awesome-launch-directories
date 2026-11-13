@@ -54,7 +54,7 @@ function validate() {
     if (!a.name || !a.url?.startsWith('https://') || !a.reason || !DATE.test(a.checked)) errors.push(`avoid entry "${a.name}" needs name, https url, reason and checked date`);
   }
   const text = JSON.stringify(all);
-  if (text.includes('—')) errors.push('the data holds an em dash; use a plain dash');
+  if (text.includes('\u2014')) errors.push('the data holds an em dash; use a plain dash');
   if (/listings\+|@wavegrain|main media/i.test(text)) errors.push('the data holds a private address or company name');
   return errors;
 }
@@ -80,7 +80,8 @@ const esc = (s) => String(s).replace(/\|/g, '\\|');
 const nameCell = (d) => `[${esc(d.name)}](${d.url})`;
 const signupCell = (d) => {
   const first = SIGNUP_LABEL[d.signup[0]];
-  const more = d.signup.slice(1).map((v) => SIGNUP_LABEL[v]);
+  const lower = (l) => (/^(Google|GitHub|X|LinkedIn|OAuth|CLI)/.test(l) ? l : l[0].toLowerCase() + l.slice(1));
+  const more = d.signup.slice(1).filter((v) => v !== 'unknown').map((v) => lower(SIGNUP_LABEL[v]));
   const gates = d.gates.filter((g) => g !== 'review' && g !== 'badge or backlink' && g !== 'payment');
   return [first + (more.length ? ` (or ${more.join(', ')})` : '') + (d.signupClaimed ? ' ²' : ''), ...gates].join(', ');
 };
@@ -91,23 +92,23 @@ const costCell = (d) => {
   return 'Unknown';
 };
 const linkCell = (d) => {
-  if (d.link === 'dofollow') return d.linkSource === 'checked' ? '🟢 Dofollow' : '🟡 Dofollow ¹';
-  if (d.link === 'nofollow') return d.linkSource === 'checked' ? '⚪ Nofollow' : '⚪ Nofollow ¹';
-  if (d.link === 'no link') return 'No link';
+  if (d.link === 'dofollow') return d.linkSource === 'checked' ? '🟢\u00a0Dofollow' : '🟡\u00a0Dofollow\u00a0¹';
+  if (d.link === 'nofollow') return d.linkSource === 'checked' ? '⚪\u00a0Nofollow' : '⚪\u00a0Nofollow\u00a0¹';
+  if (d.link === 'no link') return 'No\u00a0link';
   return '?';
 };
 const badgeCell = (d) => ({
-  none: '-', 'required to be listed': '🏷️ To be listed', 'required for dofollow': '🏷️ For dofollow',
-  'link back asked': '🔗 Link back', optional: 'Optional',
+  none: '-', 'required to be listed': '🏷️\u00a0To\u00a0be\u00a0listed', 'required for dofollow': '🏷️\u00a0For\u00a0dofollow',
+  'link back asked': '🔗\u00a0Link\u00a0back', optional: 'Optional',
 }[d.badge]);
 const liveCell = (d) => {
   if (d.result === 'live') {
-    if (d.daysToLive === 0) return '⚡ Same day';
-    if (d.daysToLive === 1) return '⚡ 1 day';
-    if (d.daysToLive !== null) return `${d.daysToLive} days`;
+    if (d.daysToLive === 0) return '⚡\u00a0Same\u00a0day';
+    if (d.daysToLive === 1) return '⚡\u00a01\u00a0day';
+    if (d.daysToLive !== null) return `${d.daysToLive}\u00a0days`;
     return 'Live';
   }
-  return d.result === 'pending' ? 'Waiting' : 'Not listed';
+  return d.result === 'pending' ? 'Waiting' : 'Not\u00a0listed';
 };
 const drCell = (d) => (d.dr === null ? '-' : `${d.dr} ³`);
 
@@ -305,7 +306,7 @@ outputs.set('assets/header-light.svg', headerSvg({ theme: 'light', rows: top, st
 outputs.set('assets/social-board.svg', headerSvg({ theme: 'dark', rows: top, stats, still: true }));
 
 for (const [file, content] of outputs) {
-  if (content.includes('—')) {
+  if (content.includes('\u2014')) {
     console.error(`${file} would contain an em dash; fix the template or data`);
     process.exit(1);
   }

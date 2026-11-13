@@ -49,4 +49,8 @@ Research: [research/ANALYSIS.md](../research/ANALYSIS.md).
 
 ## Review
 
-- Built and checked on 2026-11-13; see the Now block for the state.
+- 2026-11-13: `npm run check` passes; awesome-lint 2.3.0 reports only `awesome-github` ("must reside in a valid git repository"), which needs the GitHub repo.
+- README rendered locally with GitHub's Markdown CSS and checked in light and dark; the header board shows even when the animation is paused.
+- The first header version hid the rows until the animation played, so a paused page showed an empty board; fixed by making the resting state the visible one.
+- Left out of the list: search engines, our own profiles, mails to companies, editorial posts, group rows; 13 closed or spammy places sit in "Places to avoid" without links.
+- Commits are authored by the machine's global git user (a GitHub handle, not a personal name); decide before publishing whether to keep it.

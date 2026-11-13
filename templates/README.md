@@ -97,7 +97,7 @@ Clear pre-filled fields before you type: one URL field started with `http://`, a
 Never reuse a browser tab that holds a filled form.
 
 **Step 6. Decide on badges once.**
-About one place in ten wanted its badge on your site.
+About one place in eight wanted its badge on your site.
 We put a few on one "Featured on" page linked from the footer, instead of a footer full of badges.
 Google's spam policies name excessive link exchanges, so keep it small.
 

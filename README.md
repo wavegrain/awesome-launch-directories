@@ -68,35 +68,35 @@ The [full view](filters/live-in-a-day.md) adds notes and dates.
 
 | Directory                                                                                           | Sign-up                                                 | Cost                        | Link        | Badge            | Live for us |
 | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | --------------------------- | ----------- | ---------------- | ----------- |
-| [mcpserver.dev](https://mcpserver.dev)                                                              | No sign-up                                              | Free                        | 🟢 Dofollow | -                | ⚡ Same day  |
-| [0xWelt/awesome-agent-ecosystem](https://github.com/0xWelt/Awesome-Agent-Ecosystem)                 | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [abordage/awesome-mcp](https://github.com/abordage/awesome-mcp)                                     | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [Chat2AnyLLM/awesome-repo-configs](https://github.com/Chat2AnyLLM/awesome-repo-configs)             | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [CurlShip](https://curlship.com)                                                                    | CLI or API                                              | Free, paid options          | ⚪ Nofollow  | 🏷️ For dofollow | ⚡ Same day  |
-| [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)       | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [odedkovach/verified-remote-mcp-servers](https://github.com/odedkovach/verified-remote-mcp-servers) | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [planetabhi/riseofmachine](https://github.com/planetabhi/riseofmachine)                             | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers)             | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [Sitelike](https://www.sitelike.org)                                                                | No sign-up, captcha                                     | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [skills.sh](https://skills.sh)                                                                      | CLI or API                                              | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
-| [AI Tool Finder (.ai)](https://aitoolfinder.ai)                                                     | No sign-up                                              | Free                        | ?           | -                | ⚡ Same day  |
-| [Glama](https://glama.ai/mcp)                                                                       | No sign-up (or Google, GitHub, Password account) ², DNS | Free                        | ?           | -                | ⚡ Same day  |
-| [LibHunt](https://www.libhunt.com)                                                                  | No sign-up                                              | Free                        | ?           | -                | ⚡ Same day  |
-| [Manufact](https://manufact.com/leaderboard)                                                        | No sign-up                                              | Free                        | ?           | -                | ⚡ Same day  |
-| [Official MCP Registry](https://registry.modelcontextprotocol.io)                                   | CLI or API, DNS                                         | Free                        | ?           | -                | ⚡ Same day  |
-| [Raycast MCP Registry](https://github.com/raycast/extensions)                                       | GitHub PR                                               | Free                        | ?           | -                | ⚡ Same day  |
-| [Twelve Tools](https://twelve.tools)                                                                | Email field                                             | Free, paid from $36 pro     | ?           | 🏷️ To be listed | ⚡ Same day  |
-| [AI ToolBoard](https://aitoolboard.com)                                                             | No sign-up                                              | Free                        | 🟢 Dofollow | -                | ⚡ 1 day     |
-| [LobeHub](https://lobehub.com/mcp)                                                                  | No sign-up (or CLI or API, GitHub) ²                    | Free                        | 🟢 Dofollow | -                | ⚡ 1 day     |
-| [mcpservers.org](https://mcpservers.org)                                                            | Email field                                             | Free, paid from $39 premium | ⚪ Nofollow  | -                | ⚡ 1 day     |
-| [mcptry](https://mcptry.com)                                                                        | No sign-up (or Unknown), DNS                            | Free                        | ⚪ Nofollow  | -                | ⚡ 1 day     |
-| [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)               | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ 1 day     |
-| [AI PICKS](https://aipicks.jp)                                                                      | Email field                                             | Free                        | ?           | Optional         | ⚡ 1 day     |
-| [G2](https://www.g2.com)                                                                            | Magic link (or LinkedIn, Google) ²                      | Free                        | ?           | -                | ⚡ 1 day     |
-| [MCP Catalog](https://mcpcatalog.dev)                                                               | No sign-up                                              | Free                        | ?           | -                | ⚡ 1 day     |
-| [Skillselion](https://skillselion.com)                                                              | Send a mail                                             | Free                        | ?           | Optional         | ⚡ 1 day     |
-| [Hermes Agent catalog](https://github.com/NousResearch/hermes-agent)                                | GitHub PR                                               | Free                        | No link     | -                | ⚡ 1 day     |
-| [The MCP Index](https://themcpindex.com)                                                            | No sign-up                                              | Free                        | No link     | -                | ⚡ 1 day     |
+| [mcpserver.dev](https://mcpserver.dev)                                                              | No sign-up                                              | Free                        | 🟢 Dofollow | -                | ⚡ Same day  |
+| [0xWelt/awesome-agent-ecosystem](https://github.com/0xWelt/Awesome-Agent-Ecosystem)                 | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [abordage/awesome-mcp](https://github.com/abordage/awesome-mcp)                                     | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [Chat2AnyLLM/awesome-repo-configs](https://github.com/Chat2AnyLLM/awesome-repo-configs)             | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [CurlShip](https://curlship.com)                                                                    | CLI or API                                              | Free, paid options          | ⚪ Nofollow  | 🏷️ For dofollow | ⚡ Same day  |
+| [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins)       | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [odedkovach/verified-remote-mcp-servers](https://github.com/odedkovach/verified-remote-mcp-servers) | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [planetabhi/riseofmachine](https://github.com/planetabhi/riseofmachine)                             | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers)             | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [Sitelike](https://www.sitelike.org)                                                                | No sign-up, captcha                                     | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [skills.sh](https://skills.sh)                                                                      | CLI or API                                              | Free                        | ⚪ Nofollow  | -                | ⚡ Same day  |
+| [AI Tool Finder (.ai)](https://aitoolfinder.ai)                                                     | No sign-up                                              | Free                        | ?           | -                | ⚡ Same day  |
+| [Glama](https://glama.ai/mcp)                                                                       | No sign-up (or Google, GitHub, password account) ², DNS | Free                        | ?           | -                | ⚡ Same day  |
+| [LibHunt](https://www.libhunt.com)                                                                  | No sign-up                                              | Free                        | ?           | -                | ⚡ Same day  |
+| [Manufact](https://manufact.com/leaderboard)                                                        | No sign-up                                              | Free                        | ?           | -                | ⚡ Same day  |
+| [Official MCP Registry](https://registry.modelcontextprotocol.io)                                   | CLI or API, DNS                                         | Free                        | ?           | -                | ⚡ Same day  |
+| [Raycast MCP Registry](https://github.com/raycast/extensions)                                       | GitHub PR                                               | Free                        | ?           | -                | ⚡ Same day  |
+| [Twelve Tools](https://twelve.tools)                                                                | Email field                                             | Free, paid from $36 pro     | ?           | 🏷️ To be listed | ⚡ Same day  |
+| [AI ToolBoard](https://aitoolboard.com)                                                             | No sign-up                                              | Free                        | 🟢 Dofollow | -                | ⚡ 1 day     |
+| [LobeHub](https://lobehub.com/mcp)                                                                  | No sign-up (or CLI or API, GitHub) ²                    | Free                        | 🟢 Dofollow | -                | ⚡ 1 day     |
+| [mcpservers.org](https://mcpservers.org)                                                            | Email field                                             | Free, paid from $39 premium | ⚪ Nofollow  | -                | ⚡ 1 day     |
+| [mcptry](https://mcptry.com)                                                                        | No sign-up, DNS                                         | Free                        | ⚪ Nofollow  | -                | ⚡ 1 day     |
+| [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)               | GitHub PR                                               | Free                        | ⚪ Nofollow  | -                | ⚡ 1 day     |
+| [AI PICKS](https://aipicks.jp)                                                                      | Email field                                             | Free                        | ?           | Optional         | ⚡ 1 day     |
+| [G2](https://www.g2.com)                                                                            | Magic link (or LinkedIn, Google) ²                      | Free                        | ?           | -                | ⚡ 1 day     |
+| [MCP Catalog](https://mcpcatalog.dev)                                                               | No sign-up                                              | Free                        | ?           | -                | ⚡ 1 day     |
+| [Skillselion](https://skillselion.com)                                                              | Send a mail                                             | Free                        | ?           | Optional         | ⚡ 1 day     |
+| [Hermes Agent catalog](https://github.com/NousResearch/hermes-agent)                                | GitHub PR                                               | Free                        | No link     | -                | ⚡ 1 day     |
+| [The MCP Index](https://themcpindex.com)                                                            | No sign-up                                              | Free                        | No link     | -                | ⚡ 1 day     |
 
 ### Free and dofollow
 
@@ -107,20 +107,20 @@ Places already shown in a section above are not repeated here; [the full view](f
 
 | Directory                                         | Sign-up                        | Cost                          | Link          | Badge            | Live for us |
 | ------------------------------------------------- | ------------------------------ | ----------------------------- | ------------- | ---------------- | ----------- |
-| [Viesearch](https://viesearch.com)                | Magic link                     | Free, paid from $8.40 express | 🟢 Dofollow   | -                | 3 days      |
-| [AI Tools Directory](https://aitool.paperform.co) | Email field                    | Free                          | 🟢 Dofollow   | -                | Waiting     |
-| [AI Tools Marketer](https://aitoolsmarketer.com)  | Email field                    | Free, paid options            | 🟡 Dofollow ¹ | -                | Waiting     |
-| [AIMarketly](https://www.aimarketly.com)          | Magic link                     | Free                          | 🟡 Dofollow ¹ | -                | Waiting     |
-| [Awesome Tools](https://awesome.tools)            | Unknown, click test            | Free                          | 🟡 Dofollow ¹ | 🏷️ To be listed | Waiting     |
-| [First Look](https://firstlook.tools)             | Magic link                     | Free, paid from $15.99/month  | 🟡 Dofollow ¹ | 🏷️ For dofollow | Waiting     |
-| [Human or Not](https://humanornot.co)             | Email field                    | Free                          | 🟢 Dofollow   | -                | Waiting     |
-| [Launch List](https://www.launch-list.org)        | Magic link (or Google)         | Free, paid from $9 featured   | 🟡 Dofollow ¹ | 🏷️ For dofollow | Waiting     |
-| [LaunchFree](https://launchfree.io)               | Email field, click test        | Free                          | 🟡 Dofollow ¹ | -                | Waiting     |
-| [Minimal Gallery](https://minimal.gallery)        | Email field                    | Free                          | 🟢 Dofollow   | -                | Waiting     |
-| [MossAI](https://mossai.org)                      | Magic link (or Google, GitHub) | Free                          | 🟡 Dofollow ¹ | 🏷️ To be listed | Waiting     |
-| [The Next AI](https://www.thenextai.com)          | Email field, captcha           | Free                          | 🟡 Dofollow ¹ | -                | Waiting     |
-| [TheSaaSDir](https://thesaasdir.com)              | Email field                    | Free, paid from about $9      | 🟡 Dofollow ¹ | 🏷️ To be listed | Waiting     |
-| [Toolfound](https://toolfound.com)                | Magic link                     | Free, paid from $29 priority  | 🟡 Dofollow ¹ | -                | Waiting     |
+| [Viesearch](https://viesearch.com)                | Magic link                     | Free, paid from $8.40 express | 🟢 Dofollow   | -                | 3 days      |
+| [AI Tools Directory](https://aitool.paperform.co) | Email field                    | Free                          | 🟢 Dofollow   | -                | Waiting     |
+| [AI Tools Marketer](https://aitoolsmarketer.com)  | Email field                    | Free, paid options            | 🟡 Dofollow ¹ | -                | Waiting     |
+| [AIMarketly](https://www.aimarketly.com)          | Magic link                     | Free                          | 🟡 Dofollow ¹ | -                | Waiting     |
+| [Awesome Tools](https://awesome.tools)            | Unknown, click test            | Free                          | 🟡 Dofollow ¹ | 🏷️ To be listed | Waiting     |
+| [First Look](https://firstlook.tools)             | Magic link                     | Free, paid from $15.99/month  | 🟡 Dofollow ¹ | 🏷️ For dofollow | Waiting     |
+| [Human or Not](https://humanornot.co)             | Email field                    | Free                          | 🟢 Dofollow   | -                | Waiting     |
+| [Launch List](https://www.launch-list.org)        | Magic link (or Google)         | Free, paid from $9 featured   | 🟡 Dofollow ¹ | 🏷️ For dofollow | Waiting     |
+| [LaunchFree](https://launchfree.io)               | Email field, click test        | Free                          | 🟡 Dofollow ¹ | -                | Waiting     |
+| [Minimal Gallery](https://minimal.gallery)        | Email field                    | Free                          | 🟢 Dofollow   | -                | Waiting     |
+| [MossAI](https://mossai.org)                      | Magic link (or Google, GitHub) | Free                          | 🟡 Dofollow ¹ | 🏷️ To be listed | Waiting     |
+| [The Next AI](https://www.thenextai.com)          | Email field, captcha           | Free                          | 🟡 Dofollow ¹ | -                | Waiting     |
+| [TheSaaSDir](https://thesaasdir.com)              | Email field                    | Free, paid from about $9      | 🟡 Dofollow ¹ | 🏷️ To be listed | Waiting     |
+| [Toolfound](https://toolfound.com)                | Magic link                     | Free, paid from $29 priority  | 🟡 Dofollow ¹ | -                | Waiting     |
 
 ### No account needed
 
@@ -133,9 +133,9 @@ Places already shown in a section above are not repeated here; [the full view](f
 
 | Directory                                                                                                          | Sign-up                | Cost                               | Link         | Badge            | Live for us |
 | ------------------------------------------------------------------------------------------------------------------ | ---------------------- | ---------------------------------- | ------------ | ---------------- | ----------- |
-| [Verified Tools](https://www.verifiedtools.info)                                                                   | Email field            | Free                               | ⚪ Nofollow ¹ | -                | Waiting     |
+| [Verified Tools](https://www.verifiedtools.info)                                                                   | Email field            | Free                               | ⚪ Nofollow ¹ | -                | Waiting     |
 | [AI Agents Gathering](https://agentsgathering.ai)                                                                  | Email field            | Free                               | ?            | -                | Waiting     |
-| [AI Findr](https://aifindr.com)                                                                                    | No sign-up             | Free                               | ?            | 🔗 Link back     | Waiting     |
+| [AI Findr](https://aifindr.com)                                                                                    | No sign-up             | Free                               | ?            | 🔗 Link back     | Waiting     |
 | [AI Infinity](https://docs.google.com/forms/d/e/1FAIpQLSeuaZvj-s7KkI5Zp41q9LX0i9suH61c7JR2qe6sBdDtP9r9Sg/viewform) | Email field            | Free                               | ?            | -                | Waiting     |
 | [AI Navbar](https://ainavbar.ai)                                                                                   | Email field            | Free                               | ?            | -                | Waiting     |
 | [AI NavHub](https://ainavhub.com)                                                                                  | Email field            | Free                               | ?            | -                | Waiting     |
@@ -152,7 +152,7 @@ Places already shown in a section above are not repeated here; [the full view](f
 | [apprater.net](https://apprater.net)                                                                               | Email field            | Free, paid from $14                | ?            | Optional         | Waiting     |
 | [Best AI Tools](https://bestaitools.com)                                                                           | Email field            | Free                               | ?            | -                | Waiting     |
 | [BetterBuys](https://betterbuys.com)                                                                               | Email field            | Free                               | ?            | -                | Waiting     |
-| [Boring Cash Cow](https://boringcashcow.com)                                                                       | Email field            | Free                               | ?            | 🏷️ To be listed | Waiting     |
+| [Boring Cash Cow](https://boringcashcow.com)                                                                       | Email field            | Free                               | ?            | 🏷️ To be listed | Waiting     |
 | [Business Tool Vault](https://www.businesstoolvault.com)                                                           | Email field            | Free                               | ?            | -                | Waiting     |
 | [Creator Economy Tools](https://tally.so/r/Gx7x8z)                                                                 | Email field            | Free, paid from $169 add-on        | ?            | -                | Waiting     |
 | [Curlie](https://curlie.org)                                                                                       | Email field            | Free                               | ?            | -                | Waiting     |
@@ -189,16 +189,16 @@ Places already shown in a section above are not repeated here; [the full view](f
 | [Thatsmy.ai](https://thatsmy.ai)                                                                                   | Email field            | Free                               | ?            | -                | Waiting     |
 | [The AI Navigator](https://www.theainavigator.com)                                                                 | Email field            | Free                               | ?            | -                | Waiting     |
 | [ToolsForHumans](https://www.toolsforhumans.ai)                                                                    | Email field            | Free                               | ?            | -                | Waiting     |
-| [Toolsify](https://toolsify.ai)                                                                                    | No sign-up             | Free                               | ?            | 🔗 Link back     | Waiting     |
+| [Toolsify](https://toolsify.ai)                                                                                    | No sign-up             | Free                               | ?            | 🔗 Link back     | Waiting     |
 | [TOOOLS.design](https://toools.design)                                                                             | Email field            | Free                               | ?            | -                | Waiting     |
 | [Top Similar Sites](https://www.topsimilarsites.com)                                                               | No sign-up, click test | Free                               | ?            | -                | Waiting     |
 | [TrillionAgent](https://trillionagent.com)                                                                         | No sign-up ²           | Free, paid from $1/month           | ?            | -                | Waiting     |
 | [Webrazzi](https://webrazzi.com/en/startup-form)                                                                   | Email field, captcha   | Free                               | ?            | -                | Waiting     |
-| [FutureTools](https://www.futuretools.io)                                                                          | Email field, captcha   | Free                               | No link      | -                | Waiting     |
-| [Vantaige](https://vantaige.io)                                                                                    | Email field            | Free                               | ⚪ Nofollow ¹ | 🏷️ To be listed | Not listed  |
-| [doforai](https://doforai.tools)                                                                                   | Email field            | Free, paid from $19 pro            | ?            | 🏷️ To be listed | Not listed  |
-| [ListYourTool](https://www.listyourtool.com)                                                                       | Email field            | Free                               | ?            | -                | Not listed  |
-| [Web Design Inspiration](https://www.webdesign-inspiration.com)                                                    | Email field, captcha   | Free                               | ?            | -                | Not listed  |
+| [FutureTools](https://www.futuretools.io)                                                                          | Email field, captcha   | Free                               | No link      | -                | Waiting     |
+| [Vantaige](https://vantaige.io)                                                                                    | Email field            | Free                               | ⚪ Nofollow ¹ | 🏷️ To be listed | Not listed  |
+| [doforai](https://doforai.tools)                                                                                   | Email field            | Free, paid from $19 pro            | ?            | 🏷️ To be listed | Not listed  |
+| [ListYourTool](https://www.listyourtool.com)                                                                       | Email field            | Free                               | ?            | -                | Not listed  |
+| [Web Design Inspiration](https://www.webdesign-inspiration.com)                                                    | Email field, captcha   | Free                               | ?            | -                | Not listed  |
 
 </details>
 
@@ -210,24 +210,24 @@ Places already shown in a section above are not repeated here; [the full view](f
 
 | Directory                                                                                     | Sign-up                                       | Cost                            | Link         | Badge            | Live for us |
 | --------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------- | ------------ | ---------------- | ----------- |
-| [LaunchIgniter](https://launchigniter.com)                                                    | Magic link (or Google, GitHub)                | Free, paid from $12 basic       | ⚪ Nofollow ¹ | 🏷️ To be listed | Waiting     |
-| [Neeed](https://neeed.directory)                                                              | Password account                              | Free                            | ⚪ Nofollow   | 🏷️ For dofollow | Waiting     |
-| [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | GitHub PR                                     | Free                            | ⚪ Nofollow   | 🔗 Link back     | Waiting     |
-| [SaaSGrow](https://saasgrow.app)                                                              | Magic link                                    | Free, paid from $9              | ⚪ Nofollow ¹ | 🏷️ To be listed | Waiting     |
-| [AI Tool Scoop](https://aitoolscoop.com)                                                      | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Waiting     |
-| [Huzzler](https://huzzler.so)                                                                 | Password account (or Google) ²                | Free                            | ?            | 🏷️ To be listed | Waiting     |
-| [RightAI](https://right-ai.com)                                                               | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Waiting     |
-| [ShipBoost](https://shipboost.io)                                                             | Password account (or Google)                  | Free, paid from $19 premium     | ?            | 🏷️ To be listed | Waiting     |
-| [Submit AI Tools](https://submitaitools.org)                                                  | Google, click test                            | Free, paid options              | ?            | 🏷️ To be listed | Waiting     |
-| [ToolTrove](https://tooltrove.net)                                                            | Magic link                                    | Free                            | ?            | 🏷️ For dofollow | Waiting     |
-| [AI Dream Hub](https://aidreamhub.com)                                                        | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Not listed  |
-| [AI Tool Finder (.com)](https://www.aitoolfinder.com)                                         | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Not listed  |
-| [All in AI Tools](https://allinai.tools)                                                      | Unknown ²                                     | Free, paid from $49 fast submit | ?            | 🏷️ To be listed | Not listed  |
-| [DevHub](https://devhub.best)                                                                 | Password account, captcha                     | Free, paid options              | ?            | 🏷️ To be listed | Not listed  |
-| [Launch MCP](https://launchmcp.co)                                                            | Password account (or Google)                  | Free                            | ?            | 🏷️ To be listed | Not listed  |
-| [The Startup Project](https://startupproject.org)                                             | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Not listed  |
-| [TinyHunt](https://tinyhunt.dev)                                                              | Password account (or Google, GitHub), captcha | Free, paid from $9.90           | ?            | 🏷️ To be listed | Not listed  |
-| [ToolsClaw](https://toolsclaw.com)                                                            | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Not listed  |
+| [LaunchIgniter](https://launchigniter.com)                                                    | Magic link (or Google, GitHub)                | Free, paid from $12 basic       | ⚪ Nofollow ¹ | 🏷️ To be listed | Waiting     |
+| [Neeed](https://neeed.directory)                                                              | Password account                              | Free                            | ⚪ Nofollow   | 🏷️ For dofollow | Waiting     |
+| [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | GitHub PR                                     | Free                            | ⚪ Nofollow   | 🔗 Link back     | Waiting     |
+| [SaaSGrow](https://saasgrow.app)                                                              | Magic link                                    | Free, paid from $9              | ⚪ Nofollow ¹ | 🏷️ To be listed | Waiting     |
+| [AI Tool Scoop](https://aitoolscoop.com)                                                      | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Waiting     |
+| [Huzzler](https://huzzler.so)                                                                 | Password account (or Google) ²                | Free                            | ?            | 🏷️ To be listed | Waiting     |
+| [RightAI](https://right-ai.com)                                                               | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Waiting     |
+| [ShipBoost](https://shipboost.io)                                                             | Password account (or Google)                  | Free, paid from $19 premium     | ?            | 🏷️ To be listed | Waiting     |
+| [Submit AI Tools](https://submitaitools.org)                                                  | Google, click test                            | Free, paid options              | ?            | 🏷️ To be listed | Waiting     |
+| [ToolTrove](https://tooltrove.net)                                                            | Magic link                                    | Free                            | ?            | 🏷️ For dofollow | Waiting     |
+| [AI Dream Hub](https://aidreamhub.com)                                                        | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Not listed  |
+| [AI Tool Finder (.com)](https://www.aitoolfinder.com)                                         | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Not listed  |
+| [All in AI Tools](https://allinai.tools)                                                      | Unknown ²                                     | Free, paid from $49 fast submit | ?            | 🏷️ To be listed | Not listed  |
+| [DevHub](https://devhub.best)                                                                 | Password account, captcha                     | Free, paid options              | ?            | 🏷️ To be listed | Not listed  |
+| [Launch MCP](https://launchmcp.co)                                                            | Password account (or Google)                  | Free                            | ?            | 🏷️ To be listed | Not listed  |
+| [The Startup Project](https://startupproject.org)                                             | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Not listed  |
+| [TinyHunt](https://tinyhunt.dev)                                                              | Password account (or Google, GitHub), captcha | Free, paid from $9.90           | ?            | 🏷️ To be listed | Not listed  |
+| [ToolsClaw](https://toolsclaw.com)                                                            | Unknown                                       | Free                            | ?            | 🏷️ To be listed | Not listed  |
 
 ### Launch days
 
@@ -237,7 +237,7 @@ Places already shown in a section above are not repeated here; [the full view](f
 
 | Directory                                   | Sign-up                   | Cost                         | Link       | Badge | Live for us |
 | ------------------------------------------- | ------------------------- | ---------------------------- | ---------- | ----- | ----------- |
-| [Versily](https://versily.com)              | Password account          | Free, paid from $39 featured | ⚪ Nofollow | -     | Waiting     |
+| [Versily](https://versily.com)              | Password account          | Free, paid from $39 featured | ⚪ Nofollow | -     | Waiting     |
 | [Launch Vault](https://www.launchvault.dev) | Password account, captcha | Unknown                      | ?          | -     | Waiting     |
 
 ## By category
@@ -249,18 +249,18 @@ The rest of this group, 12 of 30; [launch-sites.md](lists/launch-sites.md) has a
 
 | Directory                                           | Sign-up                      | Cost                              | Link       | Badge | Live for us |
 | --------------------------------------------------- | ---------------------------- | --------------------------------- | ---------- | ----- | ----------- |
-| [Tiny Startups](https://www.tinystartups.com)       | Magic link ²                 | Unknown                           | ⚪ Nofollow | -     | Waiting     |
+| [Tiny Startups](https://www.tinystartups.com)       | Magic link ²                 | Unknown                           | ⚪ Nofollow | -     | Waiting     |
 | [BuildVoyage](https://buildvoyage.com)              | Magic link, click test       | Free                              | ?          | -     | Waiting     |
-| [Changelog News](https://changelog.com/news/submit) | GitHub (or Password account) | Free                              | ?          | -     | Waiting     |
+| [Changelog News](https://changelog.com/news/submit) | GitHub (or password account) | Free                              | ?          | -     | Waiting     |
 | [FeedMyStartup](https://feedmystartup.com)          | Unknown                      | Free                              | ?          | -     | Waiting     |
 | [FiveTaco](https://fivetaco.com)                    | Password account (or Google) | Unknown                           | ?          | -     | Waiting     |
 | [Foundigy](https://foundigy.com)                    | Google                       | Free                              | ?          | -     | Waiting     |
 | [Launch Llama](https://tools.launchllama.co)        | Password account (or Google) | Free, paid from $23/week featured | ?          | -     | Waiting     |
-| [BuildHop](https://buildhop.io)                     | Password account (or Google) | Unknown                           | ?          | -     | Not listed  |
-| [Joinly](https://www.joinly.xyz)                    | Unknown                      | 💲 Paid (paid only)               | ?          | -     | Not listed  |
-| [Scroll Launch](https://www.scrolllaunch.com)       | Unknown                      | Unknown                           | ?          | -     | Not listed  |
-| [Startup Dope](https://startupdope.com)             | Phone, phone, DNS            | Free                              | ?          | -     | Not listed  |
-| [Startup Stash](https://startupstash.com)           | Email field                  | 💲 Paid ($199/year)               | ?          | -     | Not listed  |
+| [BuildHop](https://buildhop.io)                     | Password account (or Google) | Unknown                           | ?          | -     | Not listed  |
+| [Joinly](https://www.joinly.xyz)                    | Unknown                      | 💲 Paid (paid only)               | ?          | -     | Not listed  |
+| [Scroll Launch](https://www.scrolllaunch.com)       | Unknown                      | Unknown                           | ?          | -     | Not listed  |
+| [Startup Dope](https://startupdope.com)             | Phone, phone, DNS            | Free                              | ?          | -     | Not listed  |
+| [Startup Stash](https://startupstash.com)           | Email field                  | 💲 Paid ($199/year)               | ?          | -     | Not listed  |
 
 ### AI tool directories
 
@@ -279,19 +279,19 @@ The rest of this group, 23 of 82; [ai-tool-directories.md](lists/ai-tool-directo
 | [NAVS](https://navs.site)                                | Unknown (or Google)                   | Unknown             | ?    | -     | Waiting     |
 | [Toolbit AI](https://www.toolbit.ai)                     | Password account (or Google), captcha | Free                | ?    | -     | Waiting     |
 | [TrueAITools](https://trueaitools.com)                   | Magic link                            | Free                | ?    | -     | Waiting     |
-| [AI Indigo](https://aiindigo.com)                        | Unknown                               | Unknown             | ?    | -     | Not listed  |
-| [AISuperHub](https://www.aisuperhub.io)                  | Unknown                               | 💲 Paid ($49)       | ?    | -     | Not listed  |
-| [Best AI Brands](https://bestaibrands.com)               | Unknown                               | 💲 Paid (paid only) | ?    | -     | Not listed  |
-| [BestAIAgents](https://bestaiagents.ai)                  | Unknown                               | 💲 Paid (paid only) | ?    | -     | Not listed  |
-| [browse/ai](https://www.browse-ai.tools)                 | Unknown                               | Free                | ?    | -     | Not listed  |
-| [GroupifyAI](https://groupify.ai)                        | Unknown                               | Free                | ?    | -     | Not listed  |
-| [Online AI Tools Directory](https://www.tools-ai.online) | Unknown, captcha                      | Free                | ?    | -     | Not listed  |
-| [PoweredbyAI](https://poweredbyai.app)                   | Unknown                               | 💲 Paid ($11.99)    | ?    | -     | Not listed  |
-| [That AI Collection](https://thataicollection.com)       | Unknown                               | 💲 Paid ($25)       | ?    | -     | Not listed  |
-| [TheAIHunter](https://www.theaihunter.com)               | Unknown                               | 💲 Paid (paid only) | ?    | -     | Not listed  |
-| [TipSeason](https://www.tipseason.com)                   | Unknown                               | Free, paid from $49 | ?    | -     | Not listed  |
-| [Toplistly](https://toplistly.com)                       | Unknown, captcha                      | Free                | ?    | -     | Not listed  |
-| [Trend AI Tools](https://trendaitools.com)               | Unknown                               | 💲 Paid (paid only) | ?    | -     | Not listed  |
+| [AI Indigo](https://aiindigo.com)                        | Unknown                               | Unknown             | ?    | -     | Not listed  |
+| [AISuperHub](https://www.aisuperhub.io)                  | Unknown                               | 💲 Paid ($49)       | ?    | -     | Not listed  |
+| [Best AI Brands](https://bestaibrands.com)               | Unknown                               | 💲 Paid (paid only) | ?    | -     | Not listed  |
+| [BestAIAgents](https://bestaiagents.ai)                  | Unknown                               | 💲 Paid (paid only) | ?    | -     | Not listed  |
+| [browse/ai](https://www.browse-ai.tools)                 | Unknown                               | Free                | ?    | -     | Not listed  |
+| [GroupifyAI](https://groupify.ai)                        | Unknown                               | Free                | ?    | -     | Not listed  |
+| [Online AI Tools Directory](https://www.tools-ai.online) | Unknown, captcha                      | Free                | ?    | -     | Not listed  |
+| [PoweredbyAI](https://poweredbyai.app)                   | Unknown                               | 💲 Paid ($11.99)    | ?    | -     | Not listed  |
+| [That AI Collection](https://thataicollection.com)       | Unknown                               | 💲 Paid ($25)       | ?    | -     | Not listed  |
+| [TheAIHunter](https://www.theaihunter.com)               | Unknown                               | 💲 Paid (paid only) | ?    | -     | Not listed  |
+| [TipSeason](https://www.tipseason.com)                   | Unknown                               | Free, paid from $49 | ?    | -     | Not listed  |
+| [Toplistly](https://toplistly.com)                       | Unknown, captcha                      | Free                | ?    | -     | Not listed  |
+| [Trend AI Tools](https://trendaitools.com)               | Unknown                               | 💲 Paid (paid only) | ?    | -     | Not listed  |
 
 ### SaaS and software directories
 
@@ -303,15 +303,15 @@ The rest of this group, 12 of 27; [saas-directories.md](lists/saas-directories.m
 | [AlternativeTo](https://alternativeto.net)                                                                           | Password account (or Google, GitHub)             | Free    | ?    | -     | Waiting     |
 | [findstack](https://findstack.com)                                                                                   | Password account                                 | Free    | ?    | -     | Waiting     |
 | [SaaS Browser](https://saasbrowser.com)                                                                              | Password account (or Google, GitHub, X), captcha | Free    | ?    | -     | Waiting     |
-| [Alternative.me](https://alternative.me)                                                                             | Unknown                                          | Free    | ?    | -     | Not listed  |
-| [Apps and Websites](https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html) | Phone, phone                                     | Free    | ?    | -     | Not listed  |
-| [BufferApps](https://bufferapps.com)                                                                                 | Unknown                                          | Free    | ?    | -     | Not listed  |
-| [Crozdesk](https://vendor.revleads.com)                                                                              | Password account, phone                          | Free    | ?    | -     | Not listed  |
-| [FinancesOnline](https://financesonline.com)                                                                         | Unknown                                          | Unknown | ?    | -     | Not listed  |
-| [FindThatSoftware](https://findthatsoftware.com)                                                                     | Unknown                                          | Free    | ?    | -     | Not listed  |
-| [Sitejabber](https://biz.smartcustomer.com)                                                                          | Password account, phone                          | Free    | ?    | -     | Not listed  |
-| [SoftwareWorld](https://www.softwareworld.co)                                                                        | Unknown, captcha                                 | Free    | ?    | -     | Not listed  |
-| [TrustRadius](https://www.trustradius.com)                                                                           | Password account, captcha                        | Free    | ?    | -     | Not listed  |
+| [Alternative.me](https://alternative.me)                                                                             | Unknown                                          | Free    | ?    | -     | Not listed  |
+| [Apps and Websites](https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html) | Phone, phone                                     | Free    | ?    | -     | Not listed  |
+| [BufferApps](https://bufferapps.com)                                                                                 | Unknown                                          | Free    | ?    | -     | Not listed  |
+| [Crozdesk](https://vendor.revleads.com)                                                                              | Password account, phone                          | Free    | ?    | -     | Not listed  |
+| [FinancesOnline](https://financesonline.com)                                                                         | Unknown                                          | Unknown | ?    | -     | Not listed  |
+| [FindThatSoftware](https://findthatsoftware.com)                                                                     | Unknown                                          | Free    | ?    | -     | Not listed  |
+| [Sitejabber](https://biz.smartcustomer.com)                                                                          | Password account, phone                          | Free    | ?    | -     | Not listed  |
+| [SoftwareWorld](https://www.softwareworld.co)                                                                        | Unknown, captcha                                 | Free    | ?    | -     | Not listed  |
+| [TrustRadius](https://www.trustradius.com)                                                                           | Password account, captcha                        | Free    | ?    | -     | Not listed  |
 
 ### MCP servers, agents and skills
 
@@ -328,9 +328,9 @@ The rest of this group, 11 of 30; [mcp-and-agents.md](lists/mcp-and-agents.md) h
 | [Gemini CLI extension gallery](https://geminicli.com/extensions)           | GitHub             | Free          | ?    | -     | Waiting     |
 | [Kilo Code Marketplace](https://github.com/Kilo-Org/kilo-marketplace)      | GitHub PR          | Free          | ?    | -     | Waiting     |
 | [ToolSDK MCP registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | GitHub PR          | Free          | ?    | -     | Waiting     |
-| [Cline MCP Marketplace](https://github.com/cline/mcp-marketplace)          | GitHub PR          | Free          | ?    | -     | Not listed  |
-| [mcp.so](https://mcp.so)                                                   | Unknown            | 💲 Paid ($39) | ?    | -     | Not listed  |
-| [ToolHive registry](https://github.com/stacklok/toolhive-registry)         | GitHub PR          | Free          | ?    | -     | Not listed  |
+| [Cline MCP Marketplace](https://github.com/cline/mcp-marketplace)          | GitHub PR          | Free          | ?    | -     | Not listed  |
+| [mcp.so](https://mcp.so)                                                   | Unknown            | 💲 Paid ($39) | ?    | -     | Not listed  |
+| [ToolHive registry](https://github.com/stacklok/toolhive-registry)         | GitHub PR          | Free          | ?    | -     | Not listed  |
 
 ### Developer and API directories
 
@@ -339,7 +339,7 @@ The rest of this group, 4 of 8; [developer-and-api.md](lists/developer-and-api.m
 
 | Directory                                                             | Sign-up                      | Cost | Link       | Badge | Live for us |
 | --------------------------------------------------------------------- | ---------------------------- | ---- | ---------- | ----- | ----------- |
-| [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) | GitHub PR                    | Free | ⚪ Nofollow | -     | Waiting     |
+| [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) | GitHub PR                    | Free | ⚪ Nofollow | -     | Waiting     |
 | [APIs.guru](https://github.com/APIs-guru/openapi-directory)           | GitHub PR                    | Free | ?          | -     | Waiting     |
 | [Jentic API directory](https://github.com/jentic/jentic-public-apis)  | GitHub PR                    | Free | ?          | -     | Waiting     |
 | [Postman](https://www.postman.com)                                    | Password account (or Google) | Free | ?          | -     | Waiting     |
@@ -354,45 +354,45 @@ The rest of this group, 39 of 48; [github-lists.md](lists/github-lists.md) has a
 
 | Directory                                                                                                             | Sign-up   | Cost | Link       | Badge | Live for us |
 | --------------------------------------------------------------------------------------------------------------------- | --------- | ---- | ---------- | ----- | ----------- |
-| [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent)                                           | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [AIAnytime/Awesome-MCP-Servers](https://github.com/AIAnytime/Awesome-MCP-Servers)                                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [aliammari1/awesome-ai-tools](https://github.com/aliammari1/awesome-ai-tools)                                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [ARUNAGIRINATHAN-K/awesome-ai-agents-2026](https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026)               | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills)                                   | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists)                                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [composio-community/awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins)             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [EmbraceAGI/awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh)                                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [geek-cheth/ai-tools-hub](https://github.com/Geek-Cheth/AI-Tools-Hub)                                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [GetBindu/awesome-claude-code-and-skills](https://github.com/GetBindu/awesome-claude-code-and-skills)                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [ghimiresunil/Top-AI-Tools](https://github.com/ghimiresunil/Top-AI-Tools)                                             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills)                                                   | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [hanishrao/collective-ai-tools](https://github.com/hanishrao/collective-ai-tools)                                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers)                               | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [kairichard/awesome-nocode-lowcode](https://github.com/kairichard/awesome-nocode-lowcode)                             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [karanb192/awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills)                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers)                                             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [mehmetkahya0/AI-Catalog](https://github.com/mehmetkahya0/AI-Catalog)                                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [michielhdoteth/awesome-ai-agent-tools](https://github.com/michielhdoteth/awesome-ai-agent-tools)                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [MobileFirstLLC/social-media-hacker-list](https://github.com/MobileFirstLLC/social-media-hacker-list)                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [MobinX/awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)                                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli)                                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [Piebald-AI/awesome-gemini-cli-extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions)               | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [pingan8787/awesome-ai-tools](https://github.com/pingan8787/awesome-ai-tools)                                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [preetmishra/awesome-bootstrapped-software](https://github.com/preetmishra/awesome-bootstrapped-software)             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [sajadh76/awesome-ai-tools](https://github.com/sajadh76/awesome-AI-tools)                                             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [shahshrey/awesome-claude-code-mastery](https://github.com/shahshrey/awesome-claude-code-mastery)                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai)                               | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)                                   | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [toofast1/awesome-micro-saas](https://github.com/toofast1/awesome-micro-saas)                                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [tractiongroup/awesome-marketing-tools](https://github.com/tractiongroup/awesome-marketing-tools)                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills) | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)                                   | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [weavefox/awesome-opc](https://github.com/WeaveFox/awesome-opc)                                                       | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh)                                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [ZeroPointRepo/awesome-hermes-skills](https://github.com/ZeroPointRepo/awesome-hermes-skills)                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)                               | GitHub PR | Free | ⚪ Nofollow | -     | Not listed  |
-| [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude)                                               | GitHub PR | Free | ⚪ Nofollow | -     | Not listed  |
+| [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent)                                           | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [AIAnytime/Awesome-MCP-Servers](https://github.com/AIAnytime/Awesome-MCP-Servers)                                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [aliammari1/awesome-ai-tools](https://github.com/aliammari1/awesome-ai-tools)                                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [ARUNAGIRINATHAN-K/awesome-ai-agents-2026](https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026)               | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [BehiSecc/awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills)                                   | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [collabnix/awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists)                                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [composio-community/awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins)             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [EmbraceAGI/awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh)                                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [geek-cheth/ai-tools-hub](https://github.com/Geek-Cheth/AI-Tools-Hub)                                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [GetBindu/awesome-claude-code-and-skills](https://github.com/GetBindu/awesome-claude-code-and-skills)                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [ghimiresunil/Top-AI-Tools](https://github.com/ghimiresunil/Top-AI-Tools)                                             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills)                                                   | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [hanishrao/collective-ai-tools](https://github.com/hanishrao/collective-ai-tools)                                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers)                               | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [kairichard/awesome-nocode-lowcode](https://github.com/kairichard/awesome-nocode-lowcode)                             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [karanb192/awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills)                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers)                                             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [mehmetkahya0/AI-Catalog](https://github.com/mehmetkahya0/AI-Catalog)                                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [michielhdoteth/awesome-ai-agent-tools](https://github.com/michielhdoteth/awesome-ai-agent-tools)                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [MobileFirstLLC/social-media-hacker-list](https://github.com/MobileFirstLLC/social-media-hacker-list)                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [MobinX/awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)                                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [Piebald-AI/awesome-gemini-cli](https://github.com/Piebald-AI/awesome-gemini-cli)                                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [Piebald-AI/awesome-gemini-cli-extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions)               | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [pingan8787/awesome-ai-tools](https://github.com/pingan8787/awesome-ai-tools)                                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [preetmishra/awesome-bootstrapped-software](https://github.com/preetmishra/awesome-bootstrapped-software)             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [sajadh76/awesome-ai-tools](https://github.com/sajadh76/awesome-AI-tools)                                             | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [shahshrey/awesome-claude-code-mastery](https://github.com/shahshrey/awesome-claude-code-mastery)                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai)                               | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)                                   | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [toofast1/awesome-micro-saas](https://github.com/toofast1/awesome-micro-saas)                                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [tractiongroup/awesome-marketing-tools](https://github.com/tractiongroup/awesome-marketing-tools)                     | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills) | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)                                   | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [weavefox/awesome-opc](https://github.com/WeaveFox/awesome-opc)                                                       | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh)                                                 | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [ZeroPointRepo/awesome-hermes-skills](https://github.com/ZeroPointRepo/awesome-hermes-skills)                         | GitHub PR | Free | ⚪ Nofollow | -     | Waiting     |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)                               | GitHub PR | Free | ⚪ Nofollow | -     | Not listed  |
+| [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude)                                               | GitHub PR | Free | ⚪ Nofollow | -     | Not listed  |
 
 </details>
 
@@ -403,9 +403,9 @@ The rest of this group, 3 of 8; [design-galleries.md](lists/design-galleries.md)
 
 | Directory                                      | Sign-up          | Cost                | Link | Badge | Live for us |
 | ---------------------------------------------- | ---------------- | ------------------- | ---- | ----- | ----------- |
-| [landingpage.fyi](https://www.landingpage.fyi) | Unknown          | 💲 Paid (paid only) | ?    | -     | Not listed  |
-| [One Page Love](https://onepagelove.com)       | Unknown          | Unknown             | ?    | -     | Not listed  |
-| [Unmatched Style](https://unmatchedstyle.com)  | Unknown, captcha | Free                | ?    | -     | Not listed  |
+| [landingpage.fyi](https://www.landingpage.fyi) | Unknown          | 💲 Paid (paid only) | ?    | -     | Not listed  |
+| [One Page Love](https://onepagelove.com)       | Unknown          | Unknown             | ?    | -     | Not listed  |
+| [Unmatched Style](https://unmatchedstyle.com)  | Unknown, captcha | Free                | ?    | -     | Not listed  |
 
 ## Places to avoid
 
@@ -459,7 +459,7 @@ Clear pre-filled fields before you type: one URL field started with `http://`, a
 Never reuse a browser tab that holds a filled form.
 
 **Step 6. Decide on badges once.**
-About one place in ten wanted its badge on your site.
+About one place in eight wanted its badge on your site.
 We put a few on one "Featured on" page linked from the footer, instead of a footer full of badges.
 Google's spam policies name excessive link exchanges, so keep it small.
 
