@@ -2,10 +2,10 @@
 ## Now
 
 - **Updated:** 2026-11-13
-- **Last done:** 2026-11-13: built the list locally from the backlinks records: 233 places, generated README, 7 category files, 5 filter views, CSV and JSON, animated header, social preview; awesome-lint clean except the GitHub-only rule.
+- **Last done:** 2026-11-13: published as https://github.com/wavegrain/awesome-launch-directories (public, description, 20 topics, Wiki and Projects off); `npm run lint` passes in full.
 - **In progress:** none.
-- **Next:** owner's go to publish (steps below); then set description, topics and social preview, and run `npm run lint` again.
-- **Blocked:** [decide] publishing: repo owner (wavegrain org) and go (rec: publish under `wavegrain/awesome-launch-directories`, raised 2026-11-13).
+- **Next:** owner uploads the social preview; refresh the data from the backlinks records in two weeks.
+- **Blocked:** [mac] social preview upload: Settings, Social preview, `assets/social-preview.png` (GitHub's CLI cannot upload it).
 <!-- /now -->
 
 # Plan: Awesome Launch Directories (option 1 of `.scratch/own-directory/PLAN.md`)
@@ -31,14 +31,14 @@ Research: [research/ANALYSIS.md](../research/ANALYSIS.md).
 
 ## Publish (needs the owner's go)
 
-- [ ] [decide] Publish under `wavegrain/awesome-launch-directories`? (rec: yes, raised 2026-11-13)
-- [ ] Create the public repo, push `main`.
-- [ ] Description: `Launch directories, AI directories and places to post your startup, each tried with a real product: sign-up method, cost, dofollow or nofollow, badge rule and days to go live.`
-- [ ] Topics (20): `awesome`, `awesome-list`, `launch-directories`, `startup-directories`, `ai-directories`, `saas-directories`, `directory-submission`, `product-launch`, `startup`, `startup-marketing`, `marketing`, `seo`, `backlinks`, `dofollow`, `link-building`, `indie-hackers`, `side-project`, `mcp`, `mcp-servers`, `ai-tools`.
-- [ ] Homepage field: leave empty (no website yet).
-- [ ] Settings, Social preview: upload `assets/social-preview.png`.
-- [ ] Turn off Wiki and Projects; keep Issues on for corrections.
-- [ ] Run `npm run lint` again; `awesome-github` should pass now.
+- [x] Publish under `wavegrain/awesome-launch-directories`: owner said yes, 2026-11-13.
+- [x] Create the public repo, push `main` (2026-11-13).
+- [x] Description: `Launch directories, AI directories and places to post your startup, each tried with a real product: sign-up method, cost, dofollow or nofollow, badge rule and days to go live.`
+- [x] Topics (20): `awesome`, `awesome-list`, `launch-directories`, `startup-directories`, `ai-directories`, `saas-directories`, `directory-submission`, `product-launch`, `startup`, `startup-marketing`, `marketing`, `seo`, `backlinks`, `dofollow`, `link-building`, `indie-hackers`, `side-project`, `mcp`, `mcp-servers`, `ai-tools`.
+- [x] Homepage field: left empty (no website yet).
+- [ ] [mac] Settings, Social preview: upload `assets/social-preview.png` (GitHub's CLI cannot do it; GraphQL showed no custom image on 2026-11-13).
+- [x] Wiki and Projects off; Issues on for corrections.
+- [x] `npm run lint` passes in full after publishing (exit 0, 2026-11-13).
 - [ ] Share: Show HN or Indie Hackers post, and link it from the backlinks docs (owner decides where).
 
 ## Later
@@ -49,8 +49,8 @@ Research: [research/ANALYSIS.md](../research/ANALYSIS.md).
 
 ## Review
 
-- 2026-11-13: `npm run check` passes; awesome-lint 2.3.0 reports only `awesome-github` ("must reside in a valid git repository"), which needs the GitHub repo.
+- 2026-11-13: `npm run check` passes; before publishing, awesome-lint 2.3.0 reported only `awesome-github`; after publishing it passes in full.
 - README rendered locally with GitHub's Markdown CSS and checked in light and dark; the header board shows even when the animation is paused.
 - The first header version hid the rows until the animation played, so a paused page showed an empty board; fixed by making the resting state the visible one.
 - Left out of the list: search engines, our own profiles, mails to companies, editorial posts, group rows; 13 closed or spammy places sit in "Places to avoid" without links.
-- Commits are authored by the machine's global git user (a GitHub handle, not a personal name); decide before publishing whether to keep it.
+- Commits keep the machine's global git author (a GitHub handle, not a personal name), as the owner decided on 2026-11-13.

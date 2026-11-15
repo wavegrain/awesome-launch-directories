@@ -3,10 +3,10 @@
 - **Cluster:** tools
 - **Status:** active
 - **What:** public GitHub awesome list of launch sites, AI directories, MCP registries and GitHub lists, generated from our own submit records (sign-up, cost, link type, badge, days to live)
-- **Live at:** none yet (local only; publishing waits for the owner's go)
+- **Live at:** https://github.com/wavegrain/awesome-launch-directories
 - **Deploy:** not deployable; publishing is a push to a public GitHub repo
 - **Read first:** `tasks/todo.md`
-- **Truth:** local main (no remote yet)
+- **Truth:** origin/main
 - **Last verified:** 2026-11-13
 <!-- /project-header -->
 
@@ -23,7 +23,7 @@ Options 2 (verified remote MCP servers) and 3 (AI carousel tools) will reuse thi
 - `data/directories.json` is the only source; `README.md`, `lists/`, `filters/`, `downloads/` and `assets/header-*.svg` are generated.
   Edit the data or `templates/README.md`, then run `npm run build`.
 - `npm run check` validates the data and fails when a generated file is stale; run it before every commit.
-- `npm run lint` runs awesome-lint; the `awesome-github` rule passes only once the repo is on GitHub with its description, topics and license.
+- `npm run lint` runs awesome-lint, including the `awesome-github` rule that reads the repo's description, topics and license on GitHub.
 - Publish only public facts: never the owner's name, `listings+...` addresses, account names, internal ids or private notes.
   The build fails on a few known private strings; it is not a full guard, so read the diff.
 - Mark anything we did not see ourselves as claimed, with its source.
