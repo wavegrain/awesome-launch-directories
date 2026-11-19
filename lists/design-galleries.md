@@ -3,19 +3,23 @@
 # Design galleries
 
 Galleries that pick sites for their look. Most decline more than they take.
-8 places, last checked on 2026-11-11.
+12 places, last checked between 2026-11-11 and 2026-11-19.
 Back to the [main list](../README.md).
 
-| Directory                                                       | Sign-up                | Cost                | Link        | Badge | Live for us | DR  | Checked    | Notes                                                                                           |
-| --------------------------------------------------------------- | ---------------------- | ------------------- | ----------- | ----- | ----------- | --- | ---------- | ----------------------------------------------------------------------------------------------- |
-| [Minimal Gallery](https://minimal.gallery)                      | Email field            | Free                | 🟢 Dofollow | -     | Waiting     | -   | 2026-11-11 | Most sites are declined; 1 to 2 weeks (site says). Listing pages we sampled had followed links. |
-| [Footer Design](https://footer.design)                          | No sign-up, click test | Free                | ?           | -     | Waiting     | -   | 2026-11-11 | Turnstile passed by itself; not every site is published.                                        |
-| [Hover States](https://hoverstat.es)                            | No sign-up             | Free                | ?           | -     | Waiting     | -   | 2026-11-11 | No email field.                                                                                 |
-| [TOOOLS.design](https://toools.design)                          | Email field            | Free                | ?           | -     | Waiting     | -   | 2026-11-11 | Several weeks (site says).                                                                      |
-| [landingpage.fyi](https://www.landingpage.fyi)                  | Unknown                | 💲 Paid (paid only) | ?           | -     | Not listed  | -   | 2026-11-11 | Even the "Starter FREE" button goes to a checkout.                                              |
-| [One Page Love](https://onepagelove.com)                        | Unknown                | Unknown             | ?           | -     | Not listed  | -   | 2026-11-11 | One-page sites only.                                                                            |
-| [Unmatched Style](https://unmatchedstyle.com)                   | Unknown, captcha       | Free                | ?           | -     | Not listed  | -   | 2026-11-11 | reCAPTCHA and Turnstile; asks for an author bio.                                                |
-| [Web Design Inspiration](https://www.webdesign-inspiration.com) | Email field, captcha   | Free                | ?           | -     | Not listed  | -   | 2026-11-11 | Invisible reCAPTCHA, then a mail code.                                                          |
+| Directory                                                       | Sign-up                | Cost                | Link        | Badge | Live for us | DR   | Checked    | Notes                                                                                           |
+| --------------------------------------------------------------- | ---------------------- | ------------------- | ----------- | ----- | ----------- | ---- | ---------- | ----------------------------------------------------------------------------------------------- |
+| [Minimal Gallery](https://minimal.gallery)                      | Email field            | Free                | 🟢 Dofollow | -     | Waiting     | 61 ³ | 2026-11-11 | Most sites are declined; 1 to 2 weeks (site says). Listing pages we sampled had followed links. |
+| [Footer Design](https://footer.design)                          | No sign-up, click test | Free                | ?           | -     | Waiting     | 53 ³ | 2026-11-11 | Turnstile passed by itself; not every site is published.                                        |
+| [Hover States](https://hoverstat.es)                            | No sign-up             | Free                | ?           | -     | Waiting     | -    | 2026-11-11 | No email field.                                                                                 |
+| [Siiimple](https://siiimple.com)                                | No sign-up, captcha    | Free                | ?           | -     | Waiting     | -    | 2026-11-19 | Minimal design gallery; hand-picked, few are published. Confirm tick and mail.                  |
+| [TOOOLS.design](https://toools.design)                          | Email field            | Free                | ?           | -     | Waiting     | 50 ³ | 2026-11-11 | Several weeks (site says).                                                                      |
+| [Top Design King](https://topdesignking.com)                    | No sign-up             | Free                | ?           | -     | Waiting     | 56 ³ | 2026-11-19 | Free gallery form; about 15 days (site says).                                                   |
+| [Uwarp](https://uwarp.design)                                   | No sign-up             | Free                | ?           | -     | Waiting     | 36 ³ | 2026-11-19 | Free gallery form with two confirm ticks.                                                       |
+| [landingpage.fyi](https://www.landingpage.fyi)                  | Unknown                | 💲 Paid (paid only) | ?           | -     | Not listed  | -    | 2026-11-11 | Even the "Starter FREE" button goes to a checkout.                                              |
+| [One Page Love](https://onepagelove.com)                        | Unknown                | Unknown             | ?           | -     | Not listed  | 79 ³ | 2026-11-11 | One-page sites only.                                                                            |
+| [Prototypr Toolbox](https://prototypr.io)                       | Unknown                | 💲 Paid (Pro plan)  | ?           | -     | Not listed  | 78 ³ | 2026-11-19 | Design tools list. Sign-up needs an invite code or a paid Pro plan.                             |
+| [Unmatched Style](https://unmatchedstyle.com)                   | Unknown, captcha       | Free                | ?           | -     | Not listed  | 62 ³ | 2026-11-11 | reCAPTCHA and Turnstile; asks for an author bio.                                                |
+| [Web Design Inspiration](https://www.webdesign-inspiration.com) | Email field, captcha   | Free                | ?           | -     | Not listed  | -    | 2026-11-11 | Invisible reCAPTCHA, then a mail code.                                                          |
 
 ¹ Claimed by the site, not yet seen by us on a live page.<br>
 ² The site says it offers this sign-up; we did not use it.<br>

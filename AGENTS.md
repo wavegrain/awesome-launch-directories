@@ -34,8 +34,11 @@ Options 2 (verified remote MCP servers) and 3 (AI carousel tools) will reuse thi
 
 ## Refreshing the data
 
-The data was curated once from the backlinks records on 2026-11-13.
-To refresh, read the new rows in `backlinks/RESULTS.md` and `projects/wavegrain-log.md` on `origin/main`, update the matching entries by hand (results, days to live, link checks, dates), and rebuild.
+The data was curated from the backlinks records on 2026-11-13 and refreshed on 2026-11-19.
+To refresh, run `git -C ../backlinks fetch`, then `node scripts/import-backlinks.mjs`: it prints the places not in the list and the entries whose result, DR or check date moved, and writes nothing.
+Read those rows in `backlinks/RESULTS.md` and `projects/wavegrain-log.md` on `origin/main`, update the matching entries by hand (results, days to live, link checks, dates), and rebuild.
+Leave out search engines, our own profiles, mail pitches to companies, editorial posts, group rows and private addresses or names.
+DR numbers come from `backlinks/DR.md` (Ahrefs, read on frogdr.com).
 Keep the notes neutral and short.
 
 ## Social preview

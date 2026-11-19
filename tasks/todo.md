@@ -1,10 +1,10 @@
 <!-- now -->
 ## Now
 
-- **Updated:** 2026-11-13
-- **Last done:** 2026-11-13: published as https://github.com/wavegrain/awesome-launch-directories (public, description, 20 topics, Wiki and Projects off); `npm run lint` passes in full.
+- **Updated:** 2026-11-19
+- **Last done:** 2026-11-19: data refreshed from backlinks (branch `refresh-2026-11-19`, not pushed): 469 places (was 233), 59 live (was 30), 32 to avoid (was 13); new `scripts/import-backlinks.mjs` reports what moved.
 - **In progress:** none.
-- **Next:** owner uploads the social preview; refresh the data from the backlinks records in two weeks.
+- **Next:** coordinator merges `refresh-2026-11-19`; re-render `assets/social-preview.png` (`npm run social`) and upload it; next data refresh in two weeks.
 - **Blocked:** [mac] social preview upload: Settings, Social preview, `assets/social-preview.png` (GitHub's CLI cannot upload it).
 <!-- /now -->
 
@@ -43,7 +43,7 @@ Research: [research/ANALYSIS.md](../research/ANALYSIS.md).
 
 ## Later
 
-- [ ] Refresh the data from the backlinks records every two weeks (results, days to live, new link checks).
+- [ ] Refresh the data from the backlinks records every two weeks (results, days to live, new link checks); last run 2026-11-19 with `node scripts/import-backlinks.mjs`.
 - [ ] After 30 days and some stars: consider a PR to sindresorhus/awesome (their template asks for a non-generated, not AI-generated list, so it may be refused).
 - [ ] Options 2 and 3 of the plan reuse `scripts/build.mjs`, the header and the layout.
 

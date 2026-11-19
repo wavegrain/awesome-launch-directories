@@ -3,19 +3,19 @@
 # Developer and API directories
 
 Places for API specs, open-source repos and developer tools.
-8 places, last checked between 2026-11-11 and 2026-11-13.
+8 places, last checked between 2026-11-11 and 2026-11-14.
 Back to the [main list](../README.md).
 
-| Directory                                                             | Sign-up                      | Cost                         | Link       | Badge | Live for us | DR  | Checked    | Notes                                                                             |
-| --------------------------------------------------------------------- | ---------------------------- | ---------------------------- | ---------- | ----- | ----------- | --- | ---------- | --------------------------------------------------------------------------------- |
-| [LibHunt](https://www.libhunt.com)                                    | No sign-up                   | Free                         | ?          | -     | ⚡ Same day  | -   | 2026-11-11 | Repo URL only; approved automatically.                                            |
-| [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) | GitHub PR                    | Free                         | ⚪ Nofollow | -     | Waiting     | -   | 2026-11-13 | Bot review, then maintainer. Also shows on publicapis.dev (their CONTRIBUTING).   |
-| [API List](https://apislist.com)                                      | No sign-up                   | Free, paid from $29 priority | ?          | -     | Waiting     | -   | 2026-11-11 | The $29 priority plan was preselected; switch it off. Within 30 days (site says). |
-| [APIs.guru](https://github.com/APIs-guru/openapi-directory)           | GitHub PR                    | Free                         | ?          | -     | Waiting     | -   | 2026-11-12 | Issue with your OpenAPI spec URL.                                                 |
-| [APIs.io](https://apis.io)                                            | Email field                  | Free                         | ?          | -     | Waiting     | -   | 2026-11-13 | Added "in the next build" (site says). A newsletter box is on by default.         |
-| [Jentic API directory](https://github.com/jentic/jentic-public-apis)  | GitHub PR                    | Free                         | ?          | -     | Waiting     | -   | 2026-11-13 | Issue; a bot imports the spec within hours to a day and gives it a scorecard.     |
-| [Open Source Projects](https://opensourceprojects.cc)                 | Email field                  | Free                         | ?          | -     | Waiting     | -   | 2026-11-12 | Repo URL; may refuse repos that are not self-hostable code.                       |
-| [Postman](https://www.postman.com)                                    | Password account (or Google) | Free                         | ?          | -     | Waiting     | -   | 2026-11-12 | Public API workspaces; account with a mail code.                                  |
+| Directory                                                             | Sign-up                      | Cost                         | Link       | Badge | Live for us | DR   | Checked    | Notes                                                                                                  |
+| --------------------------------------------------------------------- | ---------------------------- | ---------------------------- | ---------- | ----- | ----------- | ---- | ---------- | ------------------------------------------------------------------------------------------------------ |
+| [marcelscruz/public-apis](https://github.com/marcelscruz/public-apis) | GitHub PR                    | Free                         | ⚪ Nofollow | -     | ⚡ Same day  | -    | 2026-11-14 | Bot review, then maintainer. Also shows on publicapis.dev (their CONTRIBUTING).                        |
+| [LibHunt](https://www.libhunt.com)                                    | No sign-up                   | Free                         | ?          | -     | ⚡ Same day  | 66 ³ | 2026-11-11 | Repo URL only; approved automatically.                                                                 |
+| [API List](https://apislist.com)                                      | No sign-up                   | Free, paid from $29 priority | ?          | -     | Waiting     | -    | 2026-11-11 | The $29 priority plan was preselected; switch it off. Within 30 days (site says).                      |
+| [APIs.guru](https://github.com/APIs-guru/openapi-directory)           | GitHub PR                    | Free                         | ?          | -     | Waiting     | -    | 2026-11-12 | Issue with your OpenAPI spec URL.                                                                      |
+| [APIs.io](https://apis.io)                                            | Email field                  | Free                         | ?          | -     | Waiting     | 54 ³ | 2026-11-13 | Added "in the next build" (site says). A newsletter box is on by default.                              |
+| [Open Source Projects](https://opensourceprojects.cc)                 | Email field                  | Free                         | ?          | -     | Waiting     | -    | 2026-11-12 | Repo URL; may refuse repos that are not self-hostable code.                                            |
+| [Postman](https://www.postman.com)                                    | Password account (or Google) | Free                         | ?          | -     | Waiting     | -    | 2026-11-12 | Public API workspaces; account with a mail code.                                                       |
+| [Jentic API directory](https://github.com/jentic/jentic-public-apis)  | GitHub PR                    | Free                         | ?          | -     | Not listed  | -    | 2026-11-14 | Issue; a bot imports the OpenAPI spec and gives it a scorecard. Ours was held on its security section. |
 
 ¹ Claimed by the site, not yet seen by us on a live page.<br>
 ² The site says it offers this sign-up; we did not use it.<br>
