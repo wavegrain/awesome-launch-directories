@@ -1,11 +1,11 @@
 <!-- now -->
 ## Now
 
-- **Updated:** 2026-11-19
-- **Last done:** 2026-11-19: data refreshed from backlinks (branch `refresh-2026-11-19`, not pushed): 469 places (was 233), 59 live (was 30), 32 to avoid (was 13); new `scripts/import-backlinks.mjs` reports what moved.
+- **Updated:** 2026-11-25
+- **Last done:** 2026-11-25: social preview uploaded in the owner's Chrome (`assets/social-preview.png` from `main`; GraphQL `usesCustomOpenGraphImage` true). 2026-11-19: data refreshed from backlinks (branch `refresh-2026-11-19`, not pushed): 469 places (was 233), 59 live (was 30), 32 to avoid (was 13); new `scripts/import-backlinks.mjs` reports what moved.
 - **In progress:** none.
-- **Next:** coordinator merges `refresh-2026-11-19`; re-render `assets/social-preview.png` (`npm run social`) and upload it; next data refresh in two weeks.
-- **Blocked:** [mac] social preview upload: Settings, Social preview, `assets/social-preview.png` (GitHub's CLI cannot upload it).
+- **Next:** coordinator merges `refresh-2026-11-19`; then re-render `assets/social-preview.png` (`npm run social`) and upload it again; next data refresh in two weeks.
+- **Blocked:** none.
 <!-- /now -->
 
 # Plan: Awesome Launch Directories (option 1 of `.scratch/own-directory/PLAN.md`)
@@ -36,7 +36,7 @@ Research: [research/ANALYSIS.md](../research/ANALYSIS.md).
 - [x] Description: `Launch directories, AI directories and places to post your startup, each tried with a real product: sign-up method, cost, dofollow or nofollow, badge rule and days to go live.`
 - [x] Topics (20): `awesome`, `awesome-list`, `launch-directories`, `startup-directories`, `ai-directories`, `saas-directories`, `directory-submission`, `product-launch`, `startup`, `startup-marketing`, `marketing`, `seo`, `backlinks`, `dofollow`, `link-building`, `indie-hackers`, `side-project`, `mcp`, `mcp-servers`, `ai-tools`.
 - [x] Homepage field: left empty (no website yet).
-- [ ] [mac] Settings, Social preview: upload `assets/social-preview.png` (GitHub's CLI cannot do it; GraphQL showed no custom image on 2026-11-13).
+- [x] Settings, Social preview: upload `assets/social-preview.png` (GitHub's CLI cannot do it; GraphQL showed no custom image on 2026-11-13). Done 2026-11-25 in the owner's Chrome; GraphQL `usesCustomOpenGraphImage` is true.
 - [x] Wiki and Projects off; Issues on for corrections.
 - [x] `npm run lint` passes in full after publishing (exit 0, 2026-11-13).
 - [ ] Share: Show HN or Indie Hackers post, and link it from the backlinks docs (owner decides where).
