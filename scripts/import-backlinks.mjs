@@ -1,13 +1,14 @@
 // Report what changed in the backlinks records since the list was last curated.
-// Reads RESULTS.md, SIGNUP-METHODS.md and DR.md from backlinks origin/main (run `git -C <backlinks> fetch` first)
+// Reads listings/RESULTS.md, SIGNUP-METHODS.md and DR.md from the seo repo's origin/main (run `git -C <seo> fetch` first;
+// the records moved there from the backlinks repo on 2026-11-27)
 // and prints places missing from data/directories.json and entries whose result, DR or check date moved.
 // It writes nothing: curate the changes by hand, then run `npm run build`.
-// Usage: node scripts/import-backlinks.mjs [path to backlinks checkout]
+// Usage: node scripts/import-backlinks.mjs [path to seo checkout]
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 
-const BL = process.argv[2] ?? new URL('../../backlinks', import.meta.url).pathname;
-const show = (file) => execFileSync('git', ['-C', BL, 'show', `origin/main:${file}`], { encoding: 'utf8', maxBuffer: 1e8 });
+const BL = process.argv[2] ?? new URL('../../seo', import.meta.url).pathname;
+const show = (file) => execFileSync('git', ['-C', BL, 'show', `origin/main:listings/${file}`], { encoding: 'utf8', maxBuffer: 1e8 });
 
 // Every Markdown table row as an object keyed by its header, with the section it sits in.
 function tables(md) {
@@ -51,6 +52,6 @@ for (const r of results) {
   if (r['Last update'] > e.lastChecked) diff.push(`checked ${e.lastChecked} -> ${r['Last update']}`);
   if (diff.length) changed.push(`${e.name} | ${diff.join('; ')} | wait: ${r['Wait until live']} | ${r['Last note']}`);
 }
-console.log(`${results.length} places in backlinks, ${data.directories.length} in the list, ${data.avoid.length} to avoid.\n`);
+console.log(`${results.length} places in the listings records, ${data.directories.length} in the list, ${data.avoid.length} to avoid.\n`);
 console.log(`## Not in the list (${missing.length})\n${missing.join('\n')}\n`);
 console.log(`## Changed since the last check (${changed.length})\n${changed.join('\n')}`);

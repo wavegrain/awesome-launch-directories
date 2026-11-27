@@ -14,7 +14,7 @@
 
 ## What this is
 
-A public "awesome" list built from the Wavegrain submit records in `~/Documents/code/backlinks` (`SIGNUP-METHODS.md`, `RESULTS.md`, `projects/wavegrain-log.md`).
+A public "awesome" list built from the Wavegrain submit records in `~/Documents/code/seo/listings` (the seo repo; it was the `backlinks` repo until 2026-11-27) (`SIGNUP-METHODS.md`, `RESULTS.md`, `projects/wavegrain-log.md`).
 It is option 1 of `~/Documents/code/.scratch/own-directory/PLAN.md`.
 Options 2 (verified remote MCP servers) and 3 (AI carousel tools) will reuse this repo's build script, header art and README layout.
 
@@ -35,10 +35,10 @@ Options 2 (verified remote MCP servers) and 3 (AI carousel tools) will reuse thi
 ## Refreshing the data
 
 The data was curated from the backlinks records on 2026-11-13 and refreshed on 2026-11-19.
-To refresh, run `git -C ../backlinks fetch`, then `node scripts/import-backlinks.mjs`: it prints the places not in the list and the entries whose result, DR or check date moved, and writes nothing.
-Read those rows in `backlinks/RESULTS.md` and `projects/wavegrain-log.md` on `origin/main`, update the matching entries by hand (results, days to live, link checks, dates), and rebuild.
+To refresh, run `git -C ../seo fetch`, then `node scripts/import-backlinks.mjs`: it prints the places not in the list and the entries whose result, DR or check date moved, and writes nothing.
+Read those rows in `seo/listings/RESULTS.md` and `projects/wavegrain-log.md` on `origin/main`, update the matching entries by hand (results, days to live, link checks, dates), and rebuild.
 Leave out search engines, our own profiles, mail pitches to companies, editorial posts, group rows and private addresses or names.
-DR numbers come from `backlinks/DR.md` (Ahrefs, read on frogdr.com).
+DR numbers come from `seo/listings/DR.md` (Ahrefs, read on frogdr.com).
 Keep the notes neutral and short.
 
 ## Social preview

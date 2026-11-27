@@ -1,10 +1,10 @@
 <!-- now -->
 ## Now
 
-- **Updated:** 2026-11-25
-- **Last done:** 2026-11-25: social preview uploaded in the owner's Chrome (`assets/social-preview.png` from `main`; GraphQL `usesCustomOpenGraphImage` true). 2026-11-19: data refreshed from backlinks (branch `refresh-2026-11-19`, not pushed): 469 places (was 233), 59 live (was 30), 32 to avoid (was 13); new `scripts/import-backlinks.mjs` reports what moved.
+- **Updated:** 2026-11-27
+- **Last done:** 2026-11-27: `scripts/import-backlinks.mjs` and `AGENTS.md` repointed to `seo/listings` (the backlinks repo moved into the seo repo); the run reads 929 places, 425 not in the list. 2026-11-25: social preview uploaded in the owner's Chrome (`assets/social-preview.png` from `main`; GraphQL `usesCustomOpenGraphImage` true). 2026-11-19: data refreshed from backlinks (merged as `99ac67c`): 469 places (was 233), 59 live (was 30), 32 to avoid (was 13); new `scripts/import-backlinks.mjs` reports what moved.
 - **In progress:** none.
-- **Next:** coordinator merges `refresh-2026-11-19`; then re-render `assets/social-preview.png` (`npm run social`) and upload it again; next data refresh in two weeks.
+- **Next:** data refresh due 2026-12-03 (`node scripts/import-backlinks.mjs`, 425 places to curate); then re-render `assets/social-preview.png` (`npm run social`) and upload it again.
 - **Blocked:** none.
 <!-- /now -->
 
