@@ -118,6 +118,8 @@ The [full view](filters/live-in-a-day.md) adds notes and dates.
 | [Toolradar](https://toolradar.com)                                                                      | Magic link, DNS                                         | Free                        | ?           | 🏷️ For dofollow | ⚡ 1 day     |
 | [Hermes Agent catalog](https://github.com/NousResearch/hermes-agent)                                    | GitHub PR                                               | Free                        | No link     | -                | ⚡ 1 day     |
 | [The MCP Index](https://themcpindex.com)                                                                | No sign-up                                              | Free                        | No link     | -                | ⚡ 1 day     |
+| [orbitlist.io](https://orbitlist.io/) | No sign-up | Free | No link | Optional | ⚡ 1 day |
+
 
 </details>
 
