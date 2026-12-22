@@ -7,7 +7,7 @@
 - **Deploy:** not deployable; publishing is a push to a public GitHub repo
 - **Read first:** `tasks/todo.md`
 - **Truth:** origin/main
-- **Last verified:** 2026-11-13
+- **Last verified:** 2026-12-22
 <!-- /project-header -->
 
 # Agent instructions
