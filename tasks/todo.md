@@ -1,10 +1,10 @@
 <!-- now -->
 ## Now
 
-- **Updated:** 2026-11-27
-- **Last done:** 2026-11-27: `scripts/import-backlinks.mjs` and `AGENTS.md` repointed to `seo/listings` (the backlinks repo moved into the seo repo); the run reads 929 places, 425 not in the list. 2026-11-25: social preview uploaded in the owner's Chrome (`assets/social-preview.png` from `main`; GraphQL `usesCustomOpenGraphImage` true). 2026-11-19: data refreshed from backlinks (merged as `99ac67c`): 469 places (was 233), 59 live (was 30), 32 to avoid (was 13); new `scripts/import-backlinks.mjs` reports what moved.
+- **Updated:** 2026-12-22
+- **Last done:** 2026-11-27: import repointed to `seo/listings`.
 - **In progress:** none.
-- **Next:** data refresh due 2026-12-03 (`node scripts/import-backlinks.mjs`, 425 places to curate); then re-render `assets/social-preview.png` (`npm run social`) and upload it again.
+- **Next:** overdue since 2026-12-03: data refresh (`node scripts/import-backlinks.mjs`), then re-render and upload the social preview.
 - **Blocked:** none.
 <!-- /now -->
 
@@ -39,11 +39,11 @@ Research: [research/ANALYSIS.md](../research/ANALYSIS.md).
 - [x] Settings, Social preview: upload `assets/social-preview.png` (GitHub's CLI cannot do it; GraphQL showed no custom image on 2026-11-13). Done 2026-11-25 in the owner's Chrome; GraphQL `usesCustomOpenGraphImage` is true.
 - [x] Wiki and Projects off; Issues on for corrections.
 - [x] `npm run lint` passes in full after publishing (exit 0, 2026-11-13).
-- [ ] Share: Show HN or Indie Hackers post, and link it from the backlinks docs (owner decides where).
+- [ ] [decide] Share it as a Show HN or an Indie Hackers post? (rec: Indie Hackers, raised 2026-11-13) Then link it from `seo/listings`.
 
 ## Later
 
-- [ ] Refresh the data from the backlinks records every two weeks (results, days to live, new link checks); last run 2026-11-19 with `node scripts/import-backlinks.mjs`.
+- [ ] Refresh the data from `seo/listings` every two weeks, overdue since 2026-12-03 (results, days to live, new link checks); last run 2026-11-19 with `node scripts/import-backlinks.mjs`.
 - [ ] After 30 days and some stars: consider a PR to sindresorhus/awesome (their template asks for a non-generated, not AI-generated list, so it may be refused).
 - [ ] Options 2 and 3 of the plan reuse `scripts/build.mjs`, the header and the layout.
 
